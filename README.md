@@ -2,13 +2,7 @@
 
 A simple, attractive and fully responsive café website built with HTML, CSS and JavaScript.
 
-## 📸 Preview
 
-![Café Website Preview](https://via.placeholder.com/800x400.png?text=My+Favourite+Café+Website)
-
-## 🚀 Live Demo
-
-[View Live Demo](https://your-username.github.io/simple-caffe-website/)
 
 ## 📁 Project Structure
 
