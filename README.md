@@ -64,20 +64,6 @@ The website is fully responsive and works on:
 - ✅ JavaScript Function
 - ✅ Responsive Design
 
-## 🤝 Contributing
 
-Contributions are welcome! Feel free to fork this project and submit a pull request.
 
-## 📧 Contact
 
-- **Email:** info@mycafe.com
-- **Phone:** 077-123-4567
-- **Location:** 123, Main Street, Colombo
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
----
-
-**Made with ❤️ and ☕**
