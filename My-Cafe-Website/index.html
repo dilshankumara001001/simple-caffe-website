@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Favourite Café</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- ====== HEADER & NAVIGATION ====== -->
+    <header>
+        <nav>
+            <div class="logo">☕ My Café</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ====== HERO SECTION (Animation) ====== -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="animate-title">Welcome to My Favourite Café</h1>
+            <p>Fresh coffee • Delicious food • Cozy atmosphere</p>
+            <button class="order-btn" onclick="orderNow()">☕ Order Now</button>
+        </div>
+    </section>
+
+    <!-- ====== ABOUT ====== -->
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>
+            We are a small, family-run café in the heart of the city.
+            Our passion is to serve the best coffee and homemade food
+            in a warm and welcoming environment.
+        </p>
+    </section>
+
+    <!-- ====== MENU (Unordered List + Table) ====== -->
+    <section id="menu" class="menu">
+        <h2>Our Menu</h2>
+
+        <!-- Unordered List: Categories -->
+        <h3>Categories</h3>
+        <ul class="menu-categories">
+            <li>☕ Hot Drinks</li>
+            <li>🧊 Cold Drinks</li>
+            <li>🍔 Burgers</li>
+            <li>🍕 Pizzas</li>
+            <li>🍰 Desserts</li>
+        </ul>
+
+        <!-- Table: Menu with Prices -->
+        <h3>Menu with Prices</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>Category</th>
+                    <th>Price (LKR)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>Espresso</td><td>Hot Drinks</td><td>450</td></tr>
+                <tr><td>Cappuccino</td><td>Hot Drinks</td><td>550</td></tr>
+                <tr><td>Iced Coffee</td><td>Cold Drinks</td><td>600</td></tr>
+                <tr><td>Fresh Juice</td><td>Cold Drinks</td><td>500</td></tr>
+                <tr><td>Chicken Burger</td><td>Burgers</td><td>850</td></tr>
+                <tr><td>Veggie Burger</td><td>Burgers</td><td>750</td></tr>
+                <tr><td>Margherita Pizza</td><td>Pizzas</td><td>1200</td></tr>
+                <tr><td>Pepperoni Pizza</td><td>Pizzas</td><td>1400</td></tr>
+                <tr><td>Chocolate Cake</td><td>Desserts</td><td>400</td></tr>
+                <tr><td>Cheesecake</td><td>Desserts</td><td>450</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- ====== GALLERY (5 Images) ====== -->
+    <section id="gallery" class="gallery">
+        <h2>Gallery</h2>
+        <div class="gallery-grid">
+            <img src="images/coffee.jpg" alt="Coffee" />
+            <img src="images/burger.jpg" alt="Burger" />
+            <img src="images/pizza.jpg" alt="Pizza" />
+            <img src="images/cake.jpg" alt="Cake" />
+            <img src="images/juice.jpg" alt="Juice" />
+        </div>
+    </section>
+
+    <!-- ====== CONTACT (5th Hyperlink) ====== -->
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <p>📍 123, Main Street, Colombo</p>
+        <p>📞 077-123-4567</p>
+        <p>✉️ <a href="mailto:info@mycafe.com">info@mycafe.com</a></p>
+        <p>
+            🌐 <a href="#" target="_blank">Facebook</a> •
+            <a href="#" target="_blank">Instagram</a> •
+            <a href="#" target="_blank">Twitter</a>
+        </p>
+    </section>
+
+    <!-- ====== FOOTER ====== -->
+    <footer>
+        <p>&copy; 2026 My Favourite Café. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
