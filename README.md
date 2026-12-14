@@ -1,7 +1,7 @@
 # ☕ My Favourite Café
 
 A simple, attractive and fully responsive café website built with HTML, CSS and JavaScript.
-
+ 
 
 
 ## 📁 Project Structure
